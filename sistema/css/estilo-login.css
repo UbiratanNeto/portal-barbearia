@@ -1,0 +1,9 @@
+body{
+    background: url(../img/barber-shop.webp);
+	background-color: #b3b3b3;
+    background-size: cover;
+}
+
+.vertical-offset-100{
+    padding-top:150px;
+}
